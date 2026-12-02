@@ -13,7 +13,7 @@ function initLanguageStore() {
   return language;
 }
 
-export const availableLanguages = ["sv", "en"] as const;
+export const availableLanguages = ["sv", "en", "el"] as const;
 export type Language = (typeof availableLanguages)[number];
 
 function createLanguageStore() {
