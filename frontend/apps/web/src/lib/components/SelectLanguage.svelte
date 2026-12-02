@@ -10,7 +10,8 @@
   // Language display names
   const languageLabels: Record<Language, string> = {
     sv: m.swedish(),
-    en: m.english()
+    en: m.english(),
+    el: m.greek()
   };
 
   const selected = writable<{ label: string; value: Language }>({
